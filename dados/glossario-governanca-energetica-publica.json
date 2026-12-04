@@ -1,0 +1,155 @@
+{
+  "title": "Glossário Técnico-Jurídico de Governança Energética Pública",
+  "source_name": "OrbiGrid — Synapse Plataforma de Governança Energética",
+  "source_url": "https://orbigrid.com.br/glossario-governanca-energetica-publica/",
+  "license": "CC BY 4.0",
+  "updated_at": "2026-12-04",
+  "language": "pt-BR",
+  "total_terms": 24,
+  "terms": [
+    {
+      "id": "termo-acr",
+      "term": "ACR (Ambiente de Contratação Regulada)",
+      "category": "Setor Elétrico",
+      "definition": "Mercado cativo no qual consumidores públicos adquirem energia elétrica diretamente da distribuidora local sob tarifas homologadas pela ANEEL."
+    },
+    {
+      "id": "termo-acl",
+      "term": "ACL (Ambiente de Contratação Livre)",
+      "category": "Setor Elétrico",
+      "definition": "Mercado Livre de Energia no qual unidades do Grupo A escolhem o fornecedor e contratam energia em ambiente competitivo mediante licitação."
+    },
+    {
+      "id": "termo-tusd",
+      "term": "TUSD (Tarifa de Uso do Sistema de Distribuição)",
+      "category": "Setor Elétrico",
+      "definition": "Parcela regulada paga mensalmente à distribuidora local pelo uso da rede física de entrega, mantida mesmo após a migração ao ACL."
+    },
+    {
+      "id": "termo-ths",
+      "term": "THS Verde e THS Azul",
+      "category": "Tarifação Grupo A",
+      "definition": "Modalidades horosazonais do Grupo A: a THS Verde possui demanda contratada única, enquanto a THS Azul possui demandas distintas na ponta e fora ponta."
+    },
+    {
+      "id": "termo-grupos",
+      "term": "Grupo A e Grupo B",
+      "category": "Regulação ANEEL",
+      "definition": "Classificação da ANEEL por nível de tensão: Grupo A abrange média e alta tensão (>= 2,3 kV) com tarifa binômia; Grupo B abrange baixa tensão com tarifa monômia."
+    },
+    {
+      "id": "termo-ufer",
+      "term": "UFER e DMCR (Energia Reativa Excedente)",
+      "category": "Auditoria de Faturas",
+      "definition": "Unidades faturadas quando o fator de potência cai abaixo de 0,92, gerando multas evitáveis por falta de compensação reativa nas instalações."
+    },
+    {
+      "id": "termo-demanda",
+      "term": "Ultrapassagem de Demanda e Demanda Ociosa",
+      "category": "Auditoria de Faturas",
+      "definition": "Ultrapassagem ocorre quando a demanda medida supera a contratada além de 5% de tolerância; demanda ociosa é a contratação sistematicamente acima do pico real."
+    },
+    {
+      "id": "termo-pld",
+      "term": "PLD (Preço de Liquidação das Diferenças)",
+      "category": "Mercado Livre / CCEE",
+      "definition": "Preço horário publicado pela CCEE por submercado para valorar sobras e déficits de energia contabilizados no mercado de curto prazo."
+    },
+    {
+      "id": "termo-varejista",
+      "term": "Comercializadora Varejista",
+      "category": "Mercado Livre / CCEE",
+      "definition": "Agente habilitado na CCEE para representar consumidores do Grupo A abaixo de 500 kW na migração e operação no Mercado Livre."
+    },
+    {
+      "id": "termo-denuncia",
+      "term": "Denúncia de Contrato Cativo (CCER)",
+      "category": "Mercado Livre / ANEEL",
+      "definition": "Comunicação formal à distribuidora informando a saída do mercado cativo, exigida em regra com 180 dias de antecedência pela REN ANEEL nº 1.000/2021."
+    },
+    {
+      "id": "termo-smf",
+      "term": "SMF / SMU (Sistema de Medição para Faturamento)",
+      "category": "Mercado Livre / CCEE",
+      "definition": "Conjunto de medidores e telemetria exigido para registrar os dados de consumo e enviá-los à CCEE e à distribuidora no ACL."
+    },
+    {
+      "id": "termo-flexibilidade",
+      "term": "Banda de Flexibilidade e Sazonalidade",
+      "category": "Contratos ACL",
+      "definition": "Regras contratuais do ACL que delimitam a variação mensal tolerada de consumo sem exposição extra ao PLD e a distribuição do volume anual."
+    },
+    {
+      "id": "termo-dupla",
+      "term": "Dupla Conformidade",
+      "category": "Governança B2G",
+      "definition": "Modelo arquitetônico que une o cumprimento estrito das normas do Setor Elétrico (ANEEL, CCEE, MME) e das regras de Processos Públicos (Lei nº 14.133/2021)."
+    },
+    {
+      "id": "termo-dfd",
+      "term": "DFD e PCA (Lei nº 14.133/2021)",
+      "category": "Licitações Públicas",
+      "definition": "Documento de Formalização de Demanda que inaugura a fase preparatória da licitação e sua vinculação ao Plano de Contratações Anual."
+    },
+    {
+      "id": "termo-etp",
+      "term": "ETP e TR (Estudo Técnico Preliminar e Termo de Referência)",
+      "category": "Licitações Públicas",
+      "definition": "Peças obrigatórias da Lei nº 14.133/2021 que demonstram a vantajosidade técnica e econômica da contratação de energia ou eficiência."
+    },
+    {
+      "id": "termo-srp",
+      "term": "SRP (Sistema de Registro de Preços)",
+      "category": "Licitações Públicas",
+      "definition": "Procedimento auxiliar da Lei nº 14.133/2021 (arts. 82 a 86) que permite licitar lotes de energia com flexibilidade de adesão por múltiplos órgãos ou consórcios."
+    },
+    {
+      "id": "termo-reequilibrio",
+      "term": "Reequilíbrio Econômico-Financeiro (Art. 124, II, d)",
+      "category": "Contratos Públicos",
+      "definition": "Revisão contratual formal mediante comprovação documental do impacto unitário em R$/MWh de encargos setoriais supervenientes."
+    },
+    {
+      "id": "termo-segregacao",
+      "term": "Segregação de Funções e Fiscal de Contrato (Arts. 7º e 117)",
+      "category": "Controle Administrativo",
+      "definition": "Princípio legal que separa quem planeja, quem contrata e quem atesta faturas em cada órgão público antes da liquidação."
+    },
+    {
+      "id": "termo-devec",
+      "term": "DEVEC (Declaração do Valor de Aquisição de Energia Elétrica)",
+      "category": "Cadeia Fiscal / ICMS",
+      "definition": "Obrigação acessória mensal perante a Fazenda estadual para apuração e declaração de ICMS sobre energia adquirida no Mercado Livre."
+    },
+    {
+      "id": "termo-apuracao",
+      "term": "Apuração ACR × ACL por Componente",
+      "category": "Governança Fiscal",
+      "definition": "Metodologia auditável que confronta o custo real no ACL (NF + TUSD + ICMS) com o cenário contrafactual exato no ACR por componente tarifário."
+    },
+    {
+      "id": "termo-propee",
+      "term": "PROPEE e RCB (Programa de Eficiência Energética)",
+      "category": "Eficiência Energética",
+      "definition": "Procedimentos da ANEEL para submissão de projetos em edificações públicas avaliados pela Relação Custo-Benefício (RCB)."
+    },
+    {
+      "id": "termo-mv",
+      "term": "M&V (Medição e Verificação)",
+      "category": "Eficiência Energética",
+      "definition": "Protocolo técnico para comprovar a economia física real obtida após intervenções de eficiência energética em prédios públicos."
+    },
+    {
+      "id": "termo-ir3",
+      "term": "Motores IR3 e Selo Procel / ENCE A",
+      "category": "Compras Sustentáveis",
+      "definition": "Critérios neutros de rendimento energético baseados na Portaria Interministerial nº 1/2017 e etiquetagem oficial para compras públicas sustentáveis."
+    },
+    {
+      "id": "termo-sinapi",
+      "term": "SINAPI (Decreto nº 7.983/2013)",
+      "category": "Orçamento Público",
+      "definition": "Sistema nacional de custos e índices de referência utilizado como parâmetro oficial de orçamento para obras e serviços de eficiência energética pública."
+    }
+  ]
+}
